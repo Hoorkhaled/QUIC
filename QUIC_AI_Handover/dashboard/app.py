@@ -42,10 +42,7 @@ def load_model_results():
 df = load_data()
 model_results = load_model_results()
 
-SOURCE_FILE = DATA / "source.txt"
-DATA_SOURCE = (
-    SOURCE_FILE.read_text().strip() if SOURCE_FILE.exists()
-    else "synthetic data"
+
 )
 
 # --------------------------------
@@ -170,7 +167,7 @@ if page == "Network Monitoring":
                     st.code(result.stdout)
 
                     st.cache_data.clear()
-                    st.rerun()
+                    
 
             except Exception as error:
                 st.error(str(error))
